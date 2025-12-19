@@ -1,0 +1,32 @@
+.background{
+    width: 100vw;
+    height: 100vh;
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.left{
+    width: 25vw;
+    height: 60vh;
+    
+}
+.container{
+    width: 50vw;
+    height: 60vh;
+    background-color: thistle;
+    display: flex;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 25vw;
+    
+}
